@@ -75,11 +75,17 @@ My 100-day journey into CloudOps, DevOps, AWS, and cloud infrastructure.
 | 61 | 12 Nov 2026 | ✅ Completed |
 | 62 | 13 Nov 2026 | ✅ Completed |
 | 63 | 14 Nov 2026 | ✅ Completed |
+| 64 | 15 Nov 2026 | ✅ Completed |
+| 65 | 16 Nov 2026 | ✅ Completed |
+| 66 | 17 Nov 2026 | ✅ Completed |
+| 67 | 18 Nov 2026 | ✅ Completed |
+| 68 | 19 Nov 2026 | ✅ Completed |
+| 69 | 20 Nov 2026 | ✅ Completed |
+| 70 | 21 Nov 2026 | ✅ Completed |
 
 
 
-
-| 64 | 15 Nov 2026 | ⏳ Upcoming |
+| 71 | 22 Nov 2026 | ⏳ Upcoming |
 
 ## Journal
 
@@ -146,6 +152,13 @@ My 100-day journey into CloudOps, DevOps, AWS, and cloud infrastructure.
 - [Day 61](journal/Day-61.md)
 - [Day 62](journal/Day-62.md)
 - [Day 63](journal/Day-63.md)
+- [Day 64](journal/Day-64.md)
+- [Day 65](journal/Day-65.md)
+- [Day 66](journal/Day-66.md)
+- [Day 67](journal/Day-67.md)
+- [Day 68](journal/Day-68.md)
+- [Day 69](journal/Day-69.md)
+- [Day 70](journal/Day-70.md)
 - [Weekly Recap](journal/Weekly-Recap-Days1to7.md)
 - [Weekly Recap](journal/Weekly-Recap-Days8to14.md)
 - [Weekly Recap](journal/Weekly-Recap-Days15to21.md)
@@ -155,3 +168,4 @@ My 100-day journey into CloudOps, DevOps, AWS, and cloud infrastructure.
 - [Weekly Recap](journal/Weekly-Recap-Days43to49.md)
 - [Weekly Recap](journal/Weekly-Recap-Days50to56.md)
 - [Weekly Recap](journal/Weekly-Recap-Days57to63.md)
+- [Weekly Recap](journal/Weekly-Recap-Days64to70.md)
