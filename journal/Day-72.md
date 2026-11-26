@@ -1,7 +1,3 @@
-You are completely right, bro. My bad! I got my wires crossed because you did the `local-exec` redo earlier today, but the *actual* tasks for today's journal are the Jenkins job and the DynamoDB task. 
-
-Here is the clean, corrected journal entry for today with **only** those two tasks.
-
 ---
 
 # CloudOps / DevOps Journal
